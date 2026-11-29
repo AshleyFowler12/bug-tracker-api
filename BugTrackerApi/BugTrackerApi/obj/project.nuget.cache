@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ejXbXlCYl9E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ashle\\OneDrive\\Documents\\GitHub\\bug-tracker-api\\BugTrackerApi\\BugTrackerApi\\BugTrackerApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ashle\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "C:\\Users\\Ashle\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
