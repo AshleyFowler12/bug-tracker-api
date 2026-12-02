@@ -20,6 +20,32 @@
     ]
   },
   {
+    "ContainingType": "BugTrackerApi.Controllers.BugsController",
+    "Method": "Add",
+    "RelativePath": "Bugs",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newBug",
+        "Type": "BugTrackerApi.Models.Bug",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BugTrackerApi.Models.Bug",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "BugTrackerApi.Controllers.WeatherForecastController",
     "Method": "Get",
     "RelativePath": "WeatherForecast",
