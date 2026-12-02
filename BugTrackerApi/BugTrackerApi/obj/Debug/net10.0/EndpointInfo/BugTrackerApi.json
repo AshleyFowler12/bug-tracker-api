@@ -141,6 +141,10 @@
   "components": {
     "schemas": {
       "Bug": {
+        "required": [
+          "description",
+          "title"
+        ],
         "type": "object",
         "properties": {
           "status": {
@@ -155,9 +159,13 @@
             "format": "int32"
           },
           "description": {
+            "maxLength": 100,
+            "minLength": 10,
             "type": "string"
           },
           "severity": {
+            "maximum": 4,
+            "minimum": 1,
             "pattern": "^-?(?:0|[1-9]\\d*)$",
             "type": [
               "integer",
@@ -166,6 +174,8 @@
             "format": "int32"
           },
           "title": {
+            "maxLength": 100,
+            "minLength": 10,
             "type": "string"
           }
         }

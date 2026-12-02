@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Ashle\\OneDrive\\Documents\\GitHub\\bug-tracker-api\\BugTrackerApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4494B77D-447B-056B-C074-E4E4E0C335A6}|BugTrackerApi\\BugTrackerApi.csproj|c:\\users\\ashle\\onedrive\\documents\\github\\bug-tracker-api\\bugtrackerapi\\bugtrackerapi\\controllers\\bugscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4494B77D-447B-056B-C074-E4E4E0C335A6}|BugTrackerApi\\BugTrackerApi.csproj|solutionrelative:bugtrackerapi\\controllers\\bugscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4494B77D-447B-056B-C074-E4E4E0C335A6}|BugTrackerApi\\BugTrackerApi.csproj|c:\\users\\ashle\\onedrive\\documents\\github\\bug-tracker-api\\bugtrackerapi\\bugtrackerapi\\models\\bug.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4494B77D-447B-056B-C074-E4E4E0C335A6}|BugTrackerApi\\BugTrackerApi.csproj|solutionrelative:bugtrackerapi\\models\\bug.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4494B77D-447B-056B-C074-E4E4E0C335A6}|BugTrackerApi\\BugTrackerApi.csproj|c:\\users\\ashle\\onedrive\\documents\\github\\bug-tracker-api\\bugtrackerapi\\bugtrackerapi\\controllers\\bugscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4494B77D-447B-056B-C074-E4E4E0C335A6}|BugTrackerApi\\BugTrackerApi.csproj|solutionrelative:bugtrackerapi\\controllers\\bugscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,17 +18,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Bug.cs",
               "DocumentMoniker": "C:\\Users\\Ashle\\OneDrive\\Documents\\GitHub\\bug-tracker-api\\BugTrackerApi\\BugTrackerApi\\Models\\Bug.cs",
               "RelativeDocumentMoniker": "BugTrackerApi\\Models\\Bug.cs",
-              "ToolTip": "C:\\Users\\Ashle\\OneDrive\\Documents\\GitHub\\bug-tracker-api\\BugTrackerApi\\BugTrackerApi\\Models\\Bug.cs",
-              "RelativeToolTip": "BugTrackerApi\\Models\\Bug.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Ashle\\OneDrive\\Documents\\GitHub\\bug-tracker-api\\BugTrackerApi\\BugTrackerApi\\Models\\Bug.cs*",
+              "RelativeToolTip": "BugTrackerApi\\Models\\Bug.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T14:26:55.327Z",
               "EditorCaption": "",
@@ -36,13 +36,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "BugsController.cs",
               "DocumentMoniker": "C:\\Users\\Ashle\\OneDrive\\Documents\\GitHub\\bug-tracker-api\\BugTrackerApi\\BugTrackerApi\\Controllers\\BugsController.cs",
               "RelativeDocumentMoniker": "BugTrackerApi\\Controllers\\BugsController.cs",
               "ToolTip": "C:\\Users\\Ashle\\OneDrive\\Documents\\GitHub\\bug-tracker-api\\BugTrackerApi\\BugTrackerApi\\Controllers\\BugsController.cs",
               "RelativeToolTip": "BugTrackerApi\\Controllers\\BugsController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCUAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T14:14:24.897Z",
               "EditorCaption": "",
