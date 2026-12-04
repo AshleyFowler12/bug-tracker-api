@@ -27,6 +27,20 @@
             return bugs;
         }
 
+
+        [HttpGet("{Id}")]
+        public ActionResult<Bug> GetOne(int Id)
+        {
+            Bug found = bugs.FirstOrDefault(p => p.Id == Id);
+
+            if (found == null)
+            {
+                return NotFound();
+            }
+
+            return found;
+        }
+
         [HttpPost]
         public ActionResult<Bug> Add(Bug newBug)
         {

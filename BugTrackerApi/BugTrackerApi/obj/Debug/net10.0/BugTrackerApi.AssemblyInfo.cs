@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BugTrackerApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5602c59d6522bd7975e509ca6c91e95a1298dd4c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc959543bd9a7323d8cf88367532753bce9e2a0b")]
 [assembly: System.Reflection.AssemblyProductAttribute("BugTrackerApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BugTrackerApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
