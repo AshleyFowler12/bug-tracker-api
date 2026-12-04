@@ -103,6 +103,22 @@
     ]
   },
   {
+    "ContainingType": "BugTrackerApi.Controllers.BugsController",
+    "Method": "Delete",
+    "RelativePath": "Bugs/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "BugTrackerApi.Controllers.WeatherForecastController",
     "Method": "Get",
     "RelativePath": "WeatherForecast",

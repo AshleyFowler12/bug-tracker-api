@@ -59,6 +59,20 @@
             return Ok(found);
         }
 
+        [HttpDelete("{id}")]
+        public IActionResult Delete(int id)
+        {
+            Bug found = bugs.FirstOrDefault(p => p.Id == id);
+
+            if (found == null)
+            {
+                return NotFound();
+            }
+
+            bugs.Remove(found);
+            return NoContent();
+        }
+
 
 
 
