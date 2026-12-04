@@ -48,14 +48,45 @@
   {
     "ContainingType": "BugTrackerApi.Controllers.BugsController",
     "Method": "GetOne",
-    "RelativePath": "Bugs/{Id}",
+    "RelativePath": "Bugs/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "Id",
+        "Name": "id",
         "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BugTrackerApi.Models.Bug",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BugTrackerApi.Controllers.BugsController",
+    "Method": "Update",
+    "RelativePath": "Bugs/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "change",
+        "Type": "BugTrackerApi.Models.Bug",
         "IsRequired": true
       }
     ],

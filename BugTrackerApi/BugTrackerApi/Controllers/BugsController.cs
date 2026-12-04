@@ -13,10 +13,10 @@
         {
 
 
-            new Bug { Status = "In Progress", Id = 1, Description = "Testing", Severity = 4, Title = "Fix Styling on button" },
-            new Bug { Status = "Done", Id = 4, Description = "Testing", Severity = 1, Title = "Add new webpage" },
-            new Bug { Status = "Failed", Id = 100, Description = "Testing", Severity = 2, Title = "Unhandled Exception" },
-            new Bug { Status = "Complete", Id = 15, Description = "Testing", Severity = 3, Title = "Add webjob to call every 10minutes" }
+           new Bug { Status = "In Progress", Id = 1, Description = "The submit button is displaying incorrectly on smaller screen resolutions. Padding, alignment and hover styling need to be corrected to ensure consistent appearance across devices.", Severity = 4, Title = "Fix Styling on button" },
+           new Bug { Status = "Done", Id = 4, Description = "Create and implement a new webpage to display additional information about the application. Ensure the page follows the existing design standards and includes navigation links.", Severity = 1, Title = "Add new webpage" },
+           new Bug { Status = "Failed", Id = 100, Description = "An unhandled exception is occurring when users attempt to submit the registration form. The application crashes without displaying an appropriate error message. Investigate the root cause and implement exception handling.", Severity = 2, Title = "Unhandled Exception" },
+           new Bug { Status = "Complete", Id = 15, Description = "Implement a scheduled background job that executes every 10 minutes. The job should retrieve pending records, process them and log the execution results for monitoring purposes.", Severity = 3, Title = "Add webjob to call every 10minutes" }
 
 
         };
@@ -28,10 +28,10 @@
         }
 
 
-        [HttpGet("{Id}")]
-        public ActionResult<Bug> GetOne(int Id)
+        [HttpGet("{id}")]
+        public ActionResult<Bug> GetOne(int id)
         {
-            Bug found = bugs.FirstOrDefault(p => p.Id == Id);
+            Bug found = bugs.FirstOrDefault(p => p.Id == id);
 
             if (found == null)
             {
@@ -40,6 +40,27 @@
 
             return found;
         }
+
+        [HttpPut("{id}")]
+        public ActionResult<Bug> Update(int id, Bug change)
+        {
+            Bug found = bugs.FirstOrDefault(p => p.Id == id);
+
+            if (found == null)
+            {
+                return NotFound();
+            }
+
+            found.Description = change.Description;
+            found.Title = change.Title;
+            found.Severity = change.Severity;
+            found.Status = change.Status;
+
+            return Ok(found);
+        }
+
+
+
 
         [HttpPost]
         public ActionResult<Bug> Add(Bug newBug)
