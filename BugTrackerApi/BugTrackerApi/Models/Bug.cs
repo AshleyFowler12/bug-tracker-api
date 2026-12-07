@@ -2,10 +2,11 @@
 {
 
     using System.ComponentModel.DataAnnotations;
+    using System.Text.Json.Serialization;
     public class Bug
     {
-        public  string Status { get; set; } 
-
+        [JsonConverter(typeof(JsonStringEnumConverter))]
+        public  BugEnum.bugStatus Status { get; set; }
 
         public  int Id { get; set; }
 

@@ -279,7 +279,7 @@
         "type": "object",
         "properties": {
           "status": {
-            "type": "string"
+            "$ref": "#/components/schemas/bugStatus"
           },
           "id": {
             "pattern": "^-?(?:0|[1-9]\\d*)$",
@@ -310,6 +310,15 @@
             "type": "string"
           }
         }
+      },
+      "bugStatus": {
+        "enum": [
+          "Open",
+          "Failed",
+          "InProgress",
+          "Done",
+          "Complete"
+        ]
       },
       "WeatherForecast": {
         "type": "object",
