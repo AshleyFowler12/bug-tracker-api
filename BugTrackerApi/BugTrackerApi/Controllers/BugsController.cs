@@ -51,6 +51,11 @@
                 return NotFound();
             }
 
+            if (IsMoveValid(found.Status, change.Status) == false)
+            {
+                return BadRequest("Cannot change status from " + found.Status + " to " + change.Status);
+            }
+
             found.Description = change.Description;
             found.Title = change.Title;
             found.Severity = change.Severity;
@@ -85,6 +90,65 @@
             bugs.Add(newBug);
             return Created($"/bugs/{newBug.Id}", newBug);
         }
+
+
+        private static bool IsMoveValid(BugEnum.bugStatus from, BugEnum.bugStatus to) 
+        {
+            if (from == to)
+            {
+                return true;
+            }
+            
+            if (from == BugEnum.bugStatus.Open && to == BugEnum.bugStatus.InProgress)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.Open && to == BugEnum.bugStatus.Failed)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.Open && to == BugEnum.bugStatus.Done)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.InProgress && to == BugEnum.bugStatus.Done)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.InProgress && to == BugEnum.bugStatus.Failed)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.InProgress && to == BugEnum.bugStatus.Open)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.Failed && to == BugEnum.bugStatus.InProgress)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.Failed && to == BugEnum.bugStatus.Done)
+            {
+                return true;
+            }
+
+            if (from == BugEnum.bugStatus.Done && to == BugEnum.bugStatus.InProgress)
+            {
+                return true;
+            }
+
+
+            return false;
+        }
+
+
 
     }
 }

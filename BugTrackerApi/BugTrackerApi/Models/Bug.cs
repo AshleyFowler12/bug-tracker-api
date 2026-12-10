@@ -5,6 +5,7 @@
     using System.Text.Json.Serialization;
     public class Bug
     {
+        [EnumDataType(typeof(BugEnum.bugStatus))]
         [JsonConverter(typeof(JsonStringEnumConverter))]
         public  BugEnum.bugStatus Status { get; set; }
 
