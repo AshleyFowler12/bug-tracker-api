@@ -1,5 +1,6 @@
 ﻿namespace BugTrackerApi.Controllers
 {
+    using BugTrackerApi.Data;
     using BugTrackerApi.Models;
     using Microsoft.AspNetCore.Mvc;
 
@@ -20,6 +21,13 @@
 
 
         };
+
+        private readonly BugContext _context;
+
+        public BugsController(BugContext context)
+        {
+            _context = context;
+        }
 
         [HttpGet]
         public List<Bug> GetAll()
