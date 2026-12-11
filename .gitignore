@@ -4,3 +4,7 @@ obj/
 *.user
 *.suo
 node_modules/
+*.db
+*.db-wal
+*.db-shm
+
